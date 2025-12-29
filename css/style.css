@@ -1,0 +1,745 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+     font-family: "Inter", sans-serif;
+}
+html, body{
+    height: 100vh;
+    overflow: hidden;
+}
+body{
+    background-color: #000000;
+    /* height: 100vh; */
+    /* overflow-y: hidden; */
+}
+header{
+    width: 100%;
+    background-color: #000000;
+    display: flex;
+    padding: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+.Left{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.Left>i{
+    margin-left: 10px;
+    font-size: 30px;
+    border-radius: 50%;
+    /* flex: 1; */
+    /* margin-right: 20px; */
+    
+}
+.Left a{
+    color: white;
+    font-size: 30px;
+
+}
+
+.fa-spotify:hover{
+    color: #1db954;
+    cursor: pointer;
+    
+
+}
+.fa-house:hover {
+    cursor: pointer;
+  background-color: #333;
+  color: #1db954;             
+}
+.searchBox{
+    width: 400px;
+    max-width: 90%;
+    display: flex;
+    margin-left: 20px;
+    align-items: center;
+    padding: 8px 12px;
+    background-color: #1f1f1f;
+    border-radius: 35px;
+    border: 2px solid transparent;
+    transition: border-color 0.2s ease;
+    position: relative;
+
+
+}
+/* .searchBox:hover{
+    border: 2px solid white;
+} */
+.searchBox button{
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+
+}
+.searchBox button:hover{
+    background-color: #333;
+    
+}
+.searchBox input{
+    border: none;
+    background: none;
+    outline: none;
+    flex: 1;
+    color:  #fff;
+    padding: 8px;
+    font-size: 16px;
+}
+.searchBox input::placeholder{
+    color: #aaa;
+}
+
+
+.Right{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-grow: 1;
+    gap: 10px;
+    
+
+
+}
+.Right a{
+    color: #a8a8a8;
+    transition: 0.3s;
+    text-transform: uppercase;
+    position: relative;
+    display: inline-block;
+}
+.Right a::after{
+    content: '';
+    width: 0;
+    height: 2px;
+    background: linear-gradient(
+    to right,
+    #1fd21f 0%, 
+    #00ff00 50%,  
+    #029102 100%);
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    transition: 0.7s;
+    /* transform: scaleX(0);
+    transition: 0.7s;
+    transform-origin: right; */
+    
+
+}
+.Right a:hover::after{
+    width: 100%;
+    left: 0;
+}
+.divider{
+    width: 1px;
+    height: 20px;
+    background-color: white;
+
+}
+.Right i{
+    color: white;
+}
+.Right button{
+    padding: 10px 25px;
+    display: block;
+    transition: 0.3s;
+    border: none;
+    
+    border-radius: 20px;
+    font-weight: bold;
+}
+.Right a:hover{
+    color: white;
+    transform: scale(1.05);
+}
+.signinlink{
+    margin-left: 15px;
+}
+.Right button:hover{
+    background-color: #a8a8a8;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.container{
+    display: flex;
+    height: 80vh;
+    margin-top: 70px;
+    gap: 10px;
+}
+.sideBar{
+    width: 25%;
+    background-color: #121212;
+    border-radius: 8px;
+}
+.sideHeader{
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.twodiv{
+    padding:20px ;
+    
+}
+.box{
+     display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+    margin-top: 10px;
+    align-items:flex-start;
+    justify-content: flex-start;
+    color: white;
+    background-color: #1F1F1F;
+    border-radius: 8px;
+    padding: 20px;
+    transition: 0.5s;
+}
+.box:hover{
+    background-color: #1db954;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.08);
+}
+.box button{
+    padding: 10px 15px;
+    margin-top: 10px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+.box button:hover{
+    cursor: pointer;
+    transform: scale(1.04);
+    background-color: #ebf0f1;
+}
+.sideFooter{
+    padding: 20px;
+
+}
+.sideFooter ul{
+    display: flex;
+    gap: 20px;
+}
+.sideFooter ul a{
+    color: white;
+    font-size: 11px;
+}
+.aboutLink{
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+
+}
+.aboutLink a{
+    color: white;
+    font-size: 11px;
+}
+.sideFooter>p{
+    color: white;
+    font-size: 14px;
+    /* margin-top: 10px; */
+
+}
+.sideFooter p:hover{
+    text-decoration: underline;
+}
+.sideFooter button{
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+    background: transparent;
+    transition: 0.3s;
+}
+.sideFooter button:hover{
+    transform: scale(1.05);
+    border: 1px solid white;
+}
+.mainContent{
+    width: 75%;
+    overflow-y: scroll;
+    scrollbar-width:none;
+    background-color: #121212;
+    border-radius: 8px;
+    padding: 10px;
+}   
+
+.trendingHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+     
+    margin-bottom: 20px;
+
+}
+/* .trending{
+    box-shadow: 0px -8px 10px mediumvioletred;
+
+} */
+.trendingHeader:hover h1{
+    text-decoration: underline;
+    cursor: pointer;
+    
+}
+.songAlbum{
+    display: flex;
+    padding-left:  10px;
+    justify-content:flex-start;
+    align-items: center;
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+.albumItems{
+    width: 200px;
+    height: 280px; 
+    color: white;
+    padding: 10px;
+    border-radius: 7px;
+}
+.popularAlbum{
+    margin-top: 30px;
+    color: white;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.popularAlbum:hover h2{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.radio{
+     margin-top: 30px;
+    color: white;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.radio:hover h2{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.albumItems h4{
+    color: white;
+    padding-bottom: 5px;
+}
+.albumItems figure{
+    width: 170px;
+    height: 170px;
+    position: relative;
+    /* border-radius: 8px; */
+}
+.albumItems, .artistBox p{
+    font-size: 13px;
+    color: #8A8A8A;
+    padding-top: 10px;
+}
+.albumItems h4{
+    padding-top: 10px;
+}
+.albumItems:hover{
+    background-color: #1f1f1fcc;
+    cursor: pointer;
+}
+.albumItems figure img{
+    width: 100%;
+    border-radius: 5px;
+
+}
+.albumItems button{
+    padding: 14px;
+    border: none;
+    position: absolute;
+    bottom: -10px;
+    right: 5px;
+    opacity: 0;
+    transition: 0.2s ease-in-out;
+    font-size: 18px;
+    border-radius: 50%;
+    background-color: #1db954;
+}
+.albumItems:hover button{
+    bottom: 5px;
+    opacity: 1;
+    cursor: pointer;
+
+}
+.artistHeader{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-top: 10px;
+}
+.artistHeader:hover h2{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.artistSection{
+     display: flex;
+    padding-left:  10px;
+    justify-content:flex-start;
+    align-items: center;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+}
+.artistBox{
+   /* border: 1px solid white; */
+     width: 200px;
+    /* height: 250px; */
+    color: white;
+    padding: 10px;
+    border-radius: 7px;
+}
+.artistBox figure{
+    width: 170px;
+    height: 170px;
+    position: relative;
+}
+.artistBox figure img{
+    width: 100%;
+    border-radius: 50%;
+
+
+}
+.artistBox h4{
+    margin-top: 10px;
+}
+.artistBox button{
+     padding: 14px;
+    border: none;
+    position: absolute;
+    bottom: -10px;
+    right: 5px;
+    opacity: 0;
+    transition: 0.2s ease-in-out;
+    font-size: 18px;
+      border-radius: 50%;
+      border: 2px solid gold;
+    background-color: #1db954;
+}
+.artistBox:hover button{
+    bottom: 5px;
+    opacity: 1;
+    cursor: pointer;
+}
+.artistBox button i{
+    transition: 0.5s ease-in-out;
+}
+.artistBox:hover button i{
+    transform: rotate(360deg);
+}
+.artistBox:hover{
+    background-color: #1f1f1fcc;
+    cursor: pointer;
+}
+
+.mainContentFooter{
+    padding: 20px;
+    margin-top: 50px;
+    
+}
+.importantLinks{
+    /* width: 100%;
+    height: 300px; */
+    padding: 20px;
+    display: flex;
+    /* align-items: center; */
+    gap: 60px;
+    /* justify-content: center; */
+    /* color: white; */
+}
+.importantlinkslable h4{
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.importantlinkslable ul li{
+    margin-bottom: 15px;
+}
+.importantlinkslable ul li a{
+    color: #8A8A8A;
+    font-size: 14px;
+}
+.importantlinkslable ul li:hover a{
+    text-decoration: underline;
+}
+.socialIcons{
+    margin-left: 80px;
+}
+.socialIcons button{
+    padding: 10px;
+    color: white;
+    border-radius: 50%;
+    font-size: 20px;
+    margin-right: 20px;
+    transition: 0.3s;
+    border: none;
+    background-color: #292929;
+}
+.mainContentFooter h4{
+    color: white;
+    padding: 20px 0px;
+    margin-top: 15px;
+}
+.socialIcons button:hover{
+    cursor: pointer;
+    background-color:#8A8A8A;
+    transform: scale(1.4);
+    
+    /* margin-bottom: 10px; */
+    
+}
+.socialIcons button:nth-child(1):hover {
+    color: #d74069;
+     background-color: rgba(228, 64, 95, 0.1);
+
+}
+.socialIcons button:nth-child(2):hover{
+    background-color: rgba(29, 161, 242, 0.1);
+    color: #1c9cea;
+}
+.socialIcons button:nth-child(3):hover{
+    color: #1877F2;
+    background-color: rgba(24, 119, 242, 0.1);
+}
+
+.chartHeader>h2{
+    color: white;
+    padding-bottom: 20px;
+    margin-top: 20px;
+}
+.chartHeader:hover h2{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.ChartsItems{
+    display: flex;
+    align-items: center;
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+.ChartBox{
+    border-radius: 8px;
+    padding: 10px;
+    transition: 0.5s;
+
+}
+
+.ChartBox figure{
+    width: 170px;
+    height: 170px;
+    position: relative;
+}
+.ChartBox:hover{
+    background-color: #1f1f1fcc;
+    cursor: pointer;
+}
+.ChartsItems p{
+    color: #8A8A8A;
+    margin-top: 5px;
+    font-size: 15px;
+}
+.ChartBox figure img{
+    border-radius: 8px;
+    width: 100%;
+}
+.ChartBox button{
+    padding: 14px;
+    border-radius: 50%;
+    border: none;
+    transition: 0.2s ease-in-out;
+    position: absolute;
+    bottom: -10px;
+    right: 5px;
+    opacity: 0;
+    background-color: #1db954;
+    font-size: 18px;
+}
+.ChartBox button i{
+    transition: 0.5s  ease-in-out;
+
+}
+.ChartBox:hover button{
+    bottom: 10px;
+    opacity: 1;
+    cursor: pointer;
+    
+}
+.ChartBox:hover button i{
+    transform: rotate(360deg);
+    color: Gold;
+}
+
+
+
+
+
+
+
+footer{
+     position: relative;
+    height: 68px;
+  width: 100%;
+  background-color: #000;
+  display: flex;
+  justify-content:flex-end;
+  align-items: center;
+  padding: 10px 40px;
+  color: #aaa;
+  box-sizing: border-box;
+}
+.controls-left {
+  display: flex;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+  gap: 20px;
+}
+.controls-right{
+    display: flex;
+    justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+}
+
+.play-btn {
+  background-color: #111;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.play-btn:hover {
+  background-color: #333;
+  cursor: pointer;
+}
+
+/* .progress-bar {
+  flex: 1;
+  height: 6px;
+  background-color: ;
+  border-radius: 5px;
+  margin: 0 40px;
+  overflow: hidden;
+}
+
+.progress {
+  width: 40%;
+  height: 100%;
+  background-color: #fff; */
+/* } */
+
+.controls-right input[type="range"] {
+  accent-color: white;
+  width: 100px;
+}
+.ChartBox:hover{
+    transform: translateY(-10px);
+}
+.searchBox label{
+    color: white;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 60px;
+    pointer-events: none;
+    transition: 0.5s;
+}
+.searchBox input:focus~label,
+.searchBox input:valid~label{
+    top: 0;
+    color: #1db954;
+    font-size: 17px;
+    background:linear-gradient(to top,#1F1F1F, rgba(0, 0, 0, 0.911)) ;
+}
+.searchBox:focus-within{
+    outline: 3px solid #fff;
+    outline-offset: -2px;
+    /* border-radius: 35px; */
+}
+
+.NewsSecction{
+    background-color: #121212;
+    padding: 20px;
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.mainBox{
+    cursor: pointer;
+    border: 1px solid white;
+   border-radius: 10px;
+    padding: 20px;
+}
+.Headings{
+    padding: 15px 0px;
+}
+.Headings h2{
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+.Headings p{
+    font-size: 18px;
+    color: white;
+    text-transform: capitalize;
+}
+.Headings p a{
+    color: white;
+}
+.Headings p>span{
+    color: #ccc;
+}
+.mainBox figure{
+    box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+    width: 350px;
+    height: 350px;
+    margin: auto;
+}
+.mainBox figure img{
+    width: 100%;
+    height: 100%;
+    background-position: c;
+}
+.boxFooter{
+    padding: 15px 0px;
+}
+.boxFooter p{
+    color: #ccc;   
+}
+.boxFooter p span{
+    color: white;
+    font-weight: bold;
+}

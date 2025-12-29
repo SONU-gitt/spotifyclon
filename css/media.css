@@ -1,0 +1,118 @@
+@media only screen and (min-width: 200px) and (max-width: 575px){
+    header{
+        width: 100%;
+
+    }  
+    .Left{
+        gap: 0px;
+    } 
+    .Right{
+        display: none;
+    }
+    .sideBar{
+        display: none;
+    }
+    .mainContent{
+        width: 100%;
+    }
+   .trendingHeader h1{
+    font-size: 18px;
+
+   }
+   .popularAlbum h2{
+    font-size: 18px;
+   }
+   /* .albumItems{
+    width: 182px;
+    height: 251px;
+   } */
+   .albumItems figure{
+    width: 100px;
+    height: 100px;
+   }
+   .albumItems{
+    width: 120px;
+    height: 177px;
+   }
+   .albumItems button{
+    display: none;
+   }
+   .albumItems p{
+    display: none;
+   }
+   .artistHeader h2{
+    font-size: 18px;
+   }
+   .artistBox{
+     width: 100px;
+    height: 100px;
+   }
+   .artistBox figure{
+    width: 100px;
+    height: 100px;
+   }
+   .artistBox button{
+    display: none;
+   }
+   .artistBox figure img{
+    width: 80px;
+   }
+   .ChartBox{
+      width: 100px;
+    height: 100px;
+   }
+   .ChartBox p{
+    display: none;
+   }
+   .ChartBox button{
+    display: none;
+   }
+   .ChartBox figure{
+    width: 100px;
+    height: 100px;
+   }
+   .ChartBox figure img{
+    width: 89px;
+   }
+   .importantLinks{
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+    gap: 0px;
+
+
+   }
+   .socialIcons{
+    margin-left: 0px;
+   }
+   .socialIcons button{
+    margin-right: 0px;
+   }
+   .controls-right{
+    display: none;
+   }
+    .searchBox {
+        width: 90%;           
+        margin-left: auto;    
+        margin-right: auto;
+        padding: 6px 10px;   
+        border-radius: 25px;  
+    }
+
+    .searchBox button {
+       display: none;
+    }
+
+    .searchBox input {
+        font-size: 14px;     
+        padding: 6px;
+    }
+
+
+}
+@media (min-width: 1600px){
+    .searchBox{
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
